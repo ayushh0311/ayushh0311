@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./banner.svg" alt="Ayush Kumar — Software Engineer @ Rimo" width="100%" />
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Ayush+Kumar+%F0%9F%91%8B;Software+Engineer+%40+Rimo+%E2%80%94+Shibuya%2C+Tokyo;I+build+AI+agents+that+actually+do+the+work;Go+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+GCP" alt="typing intro" />
 
 <a href="https://rimo.app"><img src="https://img.shields.io/badge/Rimo-core%20team-111?style=for-the-badge" /></a>
@@ -35,7 +37,8 @@ infra     ██████░░░░  GCP · Terraform · CI/CD
 ### 📊 Numbers
 
 <div align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ayushh0311&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ayushh0311&theme=tokyonight" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ayushh0311&theme=tokyonight" />
 <img height="170" src="https://streak-stats.demolab.com?user=ayushh0311&theme=tokyonight&hide_border=true" />
 </div>
 
